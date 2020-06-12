@@ -35,6 +35,6 @@ Utility software that generates two PDF files Services.pdf and Errors.pdf. Servi
 
 ### Usage
 ```
-java -classpath {path-to-tomcat-directory}\webapps\{web-application-name}\WEB-INF\classes;{path-to-tomcat-directory}\webapps\{web-application-name}\WEB-INF\lib\*;{path-to-tomcat-directory}\lib\*;. com.thinking.machines.serviceTool.Main {path-to-directory}
+java -classpath {path-to-tomcat-directory}\lib\*;{path-to-tomcat-directory}\webapps\{web-application-name}\WEB-INF\lib\*;{path-to-tomcat-directory}\webapps\{web-application-name}\WEB-INF\classes;. com.thinking.machines.serviceTool.Main {path-to-directory}
 ```
 * _{path-to-directory}_ is optional. By default, the value of _{path-to-directory}_ is current directory.
