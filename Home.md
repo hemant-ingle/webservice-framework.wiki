@@ -1,1 +1,2 @@
-Welcome to the webservice-framework wiki!
+Welcome to the webservice-framework.
+
