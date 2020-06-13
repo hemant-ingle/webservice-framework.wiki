@@ -13,7 +13,7 @@ public @interface RequestForward
 
 ## Element Details
 ### value
-> public String value
+> public java.lang.String value
 
 &nbsp;&nbsp;&nbsp; **Default:**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **""**
