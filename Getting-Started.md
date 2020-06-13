@@ -2,15 +2,15 @@
 It provides faster and easier way to create web applications.
 
 ## Requirements
-1. JDK (Java Development Kit).
-2. Tomcat.
-3. Gson Library.
-4. iText Library.
+1. [JDK (Java Development Kit).](https://www.oracle.com/java/technologies/javase-jdk14-downloads.html)
+2. [Tomcat.](https://tomcat.apache.org/index.html)
+3. [Gson Library.](https://search.maven.org/artifact/com.google.code.gson/gson/2.8.6/jar)
+4. [iText Library.](https://github.com/itext/itext7/releases)
 
 ## Installation
 1. Download the [webservice.jar](https://github.com/hemant-ingle/webservice-framework/blob/master/webservice.jar) file.
 2. Now put webservice.jar to _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\lib directory with Gson and iText libraries.
-3. Add two servlets entries into web.xml.
+3. Add two servlets entries in web.xml.
 > ### web.xml
 ```
 <servlet>
