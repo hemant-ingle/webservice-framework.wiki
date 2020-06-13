@@ -34,7 +34,7 @@ It provides faster and easier way to create web applications.
 {"packages":[]}
 ```
 
-5. Create a uploads folder in {path-to-tomcat-directory}\webapps\\{web-application-name}\WEB-INF directory.
+5. Create a folder (uploads) in {path-to-tomcat-directory}\webapps\\{web-application-name}\WEB-INF directory.
 
 ## Tool
 ### ServiceTool 
