@@ -19,7 +19,7 @@ The value of Path annotation is used by the framework to map url-pattern which i
 ""
 
 ## Example
-**Path:**
+**Path:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\path.html.
 > ### path.html
 ```html
@@ -65,13 +65,13 @@ Print request URI and path of current web application.
 </body>
 </html>
 ```
-**Path:**
+**Path:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\serviceConfiguration.conf.
 > ### serviceConfiguration.conf
 ```json
 {"packages":["com.thinking.machines.examples"]}
 ```
-**Path:**
+**Path:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\com\thinking\machines\examples\PathExample.java.
 > ### PathExample.java
 ```java
