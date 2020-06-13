@@ -1,2 +1,2 @@
-[Home](/home)
+[Home](./home)
 Getting Started
