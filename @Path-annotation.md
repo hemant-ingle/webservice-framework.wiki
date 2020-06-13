@@ -63,3 +63,37 @@ Print request URI and path of current web application. <button type="submit">Cli
 </body>
 </html>
 ```
+**Path:** *{path-to-tomcat-directory}*\webapps\\{web-application-name}\WEB-INF\classes\serviceConfiguration.conf.
+> ### serviceConfiguration.conf
+```json
+{"packages":["com.thinking.machines.examples"]}
+```
+**Path:** _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\com\thinking\machines\examples\PathExample.java.
+> ### PathExample.java
+```java
+package com.thinking.machines.examples;
+import com.thinking.machines.webservice.annotation.*;
+import javax.servlet.*;
+import javax.servlet.http.*;
+@Path("/pathExample")
+public class PathExample
+{
+@Path("/hello")
+public void printHello()
+{
+System.out.println("Hello");
+}
+@Path("/data")
+public void printData(Data data)
+{
+System.out.println(data);
+}
+@Path("/details")
+public void printDetails(HttpServletRequest request,ServletContext servletContext)
+{
+System.out.println("Request URI : "+request.getRequestURI());
+System.out.println("Path : "+servletContext.getRealPath("."));
+}
+}
+```
+
