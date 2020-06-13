@@ -72,6 +72,28 @@ Print request URI and path of current web application.
 {"packages":["com.thinking.machines.examples"]}
 ```
 **Path:**  
+&nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\com\thinking\machines\examples\Data.java.
+> ### Data.java
+```java
+package com.thinking.machines.examples;
+public class Data implements java.io.Serializable
+{
+private String value;
+public void setValue(String value)
+{
+this.value=value;
+}
+public String getValue()
+{
+return this.value;
+}
+public String toString()
+{
+return this.value;
+}
+}
+```
+**Path:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\com\thinking\machines\examples\PathExample.java.
 > ### PathExample.java
 ```java
@@ -102,5 +124,5 @@ System.out.println("Path : "+servletContext.getRealPath("."));
 ```
 > To compile above code:
 ```
-javac -classpath {path-to-tomcat-directory}_\webapps\\{web-application-name}\WEB-INF\classes;{path-to-tomcat-directory}\webapps\\{web-application-name}\WEB-INF\lib\*;{path-to-tomcat-directory}\lib\*;. *.java
+javac -classpath {path-to-tomcat-directory}\webapps\{web-application-name}\WEB-INF\classes;{path-to-tomcat-directory}\webapps\{web-application-name}\WEB-INF\lib\*;{path-to-tomcat-directory}\lib\*;. *.java
 ```
