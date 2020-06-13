@@ -1,9 +1,8 @@
 ### com.thinking.machines.webservice.annotation
 # @ResponseType annotation
-<annotation-code>
-@Target(value=METHOD)
-@Retention(value=RUNTIME)
-public @interface ResponseType
+@Target(value=METHOD)  
+@Retention(value=RUNTIME)  
+public @interface ResponseType  
 
 <annotaion-description>
 
@@ -154,6 +153,6 @@ javac -classpath {path-to-tomcat-directory}\webapps\{web-application-name}\WEB-I
 ```
 Now start tomcat server and open any browser (recommended google-chrome), in the url section type  
 ```
-http://localhost:8080/{web-application-name}/<html-file-name>
+http://localhost:8080/{web-application-name}/responseType.html
 ```
 Replace localhost by the IP address of the machine on which tomcat is running and replace 8080 by the port number on which it is listening.
