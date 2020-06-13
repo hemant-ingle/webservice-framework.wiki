@@ -1,5 +1,5 @@
-[Home](./home)
-[Getting Started](./Getting-Started)
+**[Home](./home)**  
+**[Getting Started](./Getting-Started)**  
 &nbsp;&nbsp;&nbsp;&nbsp; **[@Path annotation]()**  
 &nbsp;&nbsp;&nbsp;&nbsp; **[@ResponseType annotation]()**  
 &nbsp;&nbsp;&nbsp;&nbsp; **[@RequestForward annotation]()**  
