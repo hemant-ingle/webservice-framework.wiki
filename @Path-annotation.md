@@ -58,7 +58,7 @@ Data <input type="text" id="dataInput" name="data"><br><br>
 </form>
 <br>
 <form method="POST" action="/webservice/service/pathExample/details">
-Print request URI and path of current web application. <button type="submit">Click me</button>
+Print request URI and path of current web application.<button type="submit">Click me</button>
 </form>
 </body>
 </html>
