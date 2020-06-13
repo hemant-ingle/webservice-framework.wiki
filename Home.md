@@ -6,5 +6,5 @@ Welcome to the webservice-framework.
 &nbsp;&nbsp;&nbsp;&nbsp; **[@RequestForward annotation](./@RequestForward-annotation)**  
 &nbsp;&nbsp;&nbsp;&nbsp; **[@RequestFile annotation](./@RequestFile-annotation)**  
 &nbsp;&nbsp;&nbsp;&nbsp; **[@Secured annotation](./@Secured-annotation)**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[SecuredInterface](./@SecuredInterface-annotation)**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[SecuredInterface](./SecuredInterface)**  
 &nbsp; **[Tool](./tool)**  
