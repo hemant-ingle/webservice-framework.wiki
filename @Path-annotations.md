@@ -63,7 +63,7 @@ Print request URI and path of current web application. <button type="submit">Cli
 </body>
 </html>
 ```
-**Path:** *{path-to-tomcat-directory}*\webapps\\{web-application-name}\WEB-INF\classes\serviceConfiguration.conf.
+**Path:** _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\serviceConfiguration.conf.
 > ### serviceConfiguration.conf
 ```json
 {"packages":["com.thinking.machines.examples"]}
@@ -96,4 +96,7 @@ System.out.println("Path : "+servletContext.getRealPath("."));
 }
 }
 ```
-
+> To compile above code:
+```
+javac -classpath {path-to-tomcat-directory}_\webapps\\{web-application-name}\WEB-INF\classes;{path-to-tomcat-directory}\webapps\\{web-application-name}\WEB-INF\lib\*;{path-to-tomcat-directory}\lib\*;. *.java
+```
