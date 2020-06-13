@@ -35,7 +35,7 @@ For example: **{"packages" : ["com.thinking.machines.example", "com.webservice.s
 {"packages":[]}
 ```
 
-5. Create a folder (uploads) in {path-to-tomcat-directory}\webapps\\{web-application-name}\WEB-INF directory.
+5. Create a folder (uploads) in _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF directory.
 
 ## Tool
 ### ServiceTool 
