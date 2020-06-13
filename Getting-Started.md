@@ -28,6 +28,13 @@ It provides faster and easier way to create web applications.
  <url-pattern>/service/*</url-pattern>
 </servlet-mapping>
 ```
+4. Create a serviceConfiguration.conf file in {path-to-tomcat-directory}\webapps\\{web-application-name}\WEB-INF\classes directory. It holds the name of all the packages that contain services. To include a package name into the packages list you have to write the name of the package enclosed in double-quotes inside the square brackets and separate each package with a comma. For example {"packages" : ["com.thinking.machines.example", "com.webservice.services"]}
+> ### serviceConfiguration.conf
+```
+{"packages":[]}
+```
+
+5. Create a uploads folder in {path-to-tomcat-directory}\webapps\\{web-application-name}\WEB-INF directory.
 
 ## Tool
 ### ServiceTool 
