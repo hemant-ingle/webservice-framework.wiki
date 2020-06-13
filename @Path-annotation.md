@@ -130,3 +130,4 @@ Now start tomcat server and open any browser (recommended google-chrome), in the
 ```
 http://localhost:8080/{web-application-name}/path.html
 ```
+Replace localhost with the IP address of the machines on which tomcat is running and 8080 with the port number on which it is listening.
