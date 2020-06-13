@@ -6,12 +6,22 @@ public interface SecuredInterface
 ## Method Summary
 | Type  | Method and Description | 
 | :---: | :---: |
-| Object  | [ifNotProcessed](#ifNotProcessed)  |
-| boolean | [process](#process)  |
+| java.lang.Object  | [ifNotProcessed()](#ifNotProcessed)  |
+| boolean | [process()](#process)  |
 
 ## Method Detail
-### value
-> public java.lang.String value
+### ifNotProcessed
+> public java.lang.Object ifNotProcessed()
 
-&nbsp;&nbsp;&nbsp; **Default:**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **""**
+<method-description>
+
+&nbsp;&nbsp;&nbsp; **Returns:**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <return-description>
+
+### process
+> public boolean process(javax.servlet.http.HttpServletRequest request,javax.servlet.http.HttpSession session,javax.servlet.ServletContext servletContext)
+
+<method-description>
+
+&nbsp;&nbsp;&nbsp; **Returns:**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <return-description>
