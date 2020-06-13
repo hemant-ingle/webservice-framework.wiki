@@ -126,3 +126,7 @@ System.out.println("Path : "+servletContext.getRealPath("."));
 ```
 javac -classpath {path-to-tomcat-directory}\webapps\{web-application-name}\WEB-INF\classes;{path-to-tomcat-directory}\webapps\{web-application-name}\WEB-INF\lib\*;{path-to-tomcat-directory}\lib\*;. *.java
 ```
+Now start tomcat server and open any browser (recommended google-chrome), in the url section type  
+```
+http://localhost:8080/_{web-application-name}_/path.html
+```
