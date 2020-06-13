@@ -19,3 +19,47 @@ The value of Path annotation is used by the framework to map url-pattern which i
 ""
 
 ## Example
+**Path:** *{path-to-tomcat-directory}*\webapps\\{web-application-name}\path.html.
+> ### path.html
+```html
+<!DOCTYPE HTML>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<title>Path</title>
+<script>
+function Data(value)
+{
+this.value=value;
+}
+function sendRequest()
+{
+var xmlHttpRequest=new XMLHttpRequest();
+xmlHttpRequest.onreadystatechange=function(){
+if(this.readyState==4 && this.status==200) alert("Response : "+this.responseText);
+};
+xmlHttpRequest.open("POST","/webservice/service/pathExample/data",true);
+xmlHttpRequest.setRequestHeader("Content-type","x-www-form-urlencoded");
+var dataInput=document.getElementById("dataInput");
+var d=new Data(dataInput.value);
+xmlHttpRequest.send(JSON.stringify(d));
+}
+</script>
+</head>
+<body>
+<h1>@Path annotation Examples</h1>
+<form method="POST" action="/webservice/service/pathExample/hello">
+<button type="submit">Print Hello</button>
+</form>
+<br>
+<form>
+Data <input type="text" id="dataInput" name="data"><br><br>
+<button type="button" onclick="sendRequest()">Send Request</button>
+</form>
+<br>
+<form method="POST" action="/webservice/service/pathExample/details">
+Print request URI and path of current web application. <button type="submit">Click me</button>
+</form>
+</body>
+</html>
+```
