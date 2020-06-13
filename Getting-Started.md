@@ -12,7 +12,7 @@ It provides faster and easier way to create web applications.
 2. Now put webservice.jar to _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\lib directory with Gson and iText libraries.
 3. Add two servlets entries in web.xml.
 > ### web.xml
-```
+```xml
 <servlet>
  <servlet-name>TMData</servlet-name>
  <servlet-class>com.thinking.machines.webservice.service.TMData</servlet-class>
@@ -30,7 +30,7 @@ It provides faster and easier way to create web applications.
 ```
 4. Create a serviceConfiguration.conf file in {path-to-tomcat-directory}\webapps\\{web-application-name}\WEB-INF\classes directory. It holds the name of all the packages that contain services. To include a package name into the packages list you have to write the name of the package enclosed in double-quotes inside the square brackets and separate each package with a comma. For example {"packages" : ["com.thinking.machines.example", "com.webservice.services"]}
 > ### serviceConfiguration.conf
-```
+```json
 {"packages":[]}
 ```
 
