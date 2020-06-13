@@ -8,7 +8,7 @@ It provides faster and easier way to create web applications.
 4. iText Library.
 
 ## Installation
-1. Download the [webservice.jar](https://github.com/hemant-ingle/webservice-framework/raw/master/webservice.jar) file.
+1. Download the [webservice.jar](https://github.com/hemant-ingle/webservice-framework/blob/master/webservice.jar) file.
 2. Now put webservice.jar to _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\lib directory with Gson and iText libraries.
 3. Add two servlets entries into web.xml.
 > ### web.xml
