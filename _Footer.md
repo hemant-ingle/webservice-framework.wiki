@@ -1,0 +1,1 @@
+<p align="center">&copy; <a href='../'>webservice-framework</a></p>
