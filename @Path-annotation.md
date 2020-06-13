@@ -128,5 +128,5 @@ javac -classpath {path-to-tomcat-directory}\webapps\{web-application-name}\WEB-I
 ```
 Now start tomcat server and open any browser (recommended google-chrome), in the url section type  
 ```
-http://localhost:8080/_{web-application-name}_/path.html
+http://localhost:8080/{web-application-name}/path.html
 ```
