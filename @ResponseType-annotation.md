@@ -32,7 +32,7 @@ If the return type of a service is void then the value of ResponseType annotatio
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ""
 
 ## Example
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\responseType.html.
 > ### responseType.html
 ```html
@@ -93,13 +93,13 @@ xmlHttpRequest.send();
 </body>
 </html>
 ```
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\serviceConfiguration.conf.
 > ### serviceConfiguration.conf
 ```json
 {"packages":["com.thinking.machines.examples"]}
 ```
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\com\thinking\machines\examples\Data.java.
 > ### Data.java
 ```java
@@ -121,7 +121,7 @@ return this.value;
 }
 }
 ```
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\com\thinking\machines\examples\ResponseTypeExample.java.
 > ### ResponseTypeExample.java
 ```java
