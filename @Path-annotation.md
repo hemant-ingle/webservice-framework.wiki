@@ -11,12 +11,12 @@ The value of Path annotation is used by the framework to map url-pattern which i
 | :---: | :---: |
 | java.lang.String  | [value](#value)  |
 
-## Element Details
+## Element Detail
 ### value
 > public java.lang.String value
 
-**Default:**  
-""
+&nbsp;&nbsp;&nbsp; **Default:**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ""
 
 ## Example
 **Path:**  
