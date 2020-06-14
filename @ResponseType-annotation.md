@@ -1,5 +1,5 @@
 ### com.thinking.machines.webservice.annotation
-# @ResponseType annotation
+# Annotation Type ResponseType
 ```java
 @Target(value=METHOD)  
 @Retention(value=RUNTIME)  
