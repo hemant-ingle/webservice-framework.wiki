@@ -1,5 +1,5 @@
 ### com.thinking.machines.webservice.annotation
-# @Secured annotation
+# Annotation Type Secured
 ```java
 @Target(value=METHOD)  
 @Retention(value=RUNTIME)  
