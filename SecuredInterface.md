@@ -19,7 +19,7 @@ public interface SecuredInterface
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <return-description>
 
 ### process
-> public boolean process(javax.servlet.http.HttpServletRequest request,javax.servlet.http.HttpSession session,javax.servlet.ServletContext servletContext)
+> public boolean process(javax.servlet.http.HttpServletRequest request, javax.servlet.http.HttpSession session, javax.servlet.ServletContext servletContext)
 
 <method-description>
 
