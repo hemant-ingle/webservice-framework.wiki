@@ -4,7 +4,7 @@
 @Retention(value=RUNTIME)  
 public @interface Secured  
 
-<annotaion-description>
+The value of Secured annotation is a class name of [SecuredInterface](../SecuredInterface) type. If the result provided by the [process](../SecuredInterface#process) method of that class is true then the service is processed. Otherwise, the action depends on the [ifNotProcessed](../SecuredInterface#ifNotProcessed) method.
 
 ## Element Summary
 | Type  | Element and Description | 
