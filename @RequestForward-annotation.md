@@ -11,7 +11,7 @@ public @interface RequestForward
 | :---: | :---: |
 | java.lang.String  | [value](#value)  |
 
-## Element Details
+## Element Detail
 ### value
 > public java.lang.String value
 
