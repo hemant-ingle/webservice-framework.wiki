@@ -1,5 +1,5 @@
 Welcome to the webservice-framework.
-## Table of contents
+## Documentation contents
 &nbsp; **[Getting Started](./Getting-Started)**  
 &nbsp;&nbsp;&nbsp;&nbsp; **[@Path annotation](./@Path-Annotation)**  
 &nbsp;&nbsp;&nbsp;&nbsp; **[@ResponseType annotation](./@ResponseType-Annotation)**  
