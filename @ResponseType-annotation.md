@@ -9,7 +9,7 @@ public @interface ResponseType
 ## Element Summary
 | Type  | Element and Description | 
 | :---: | :---: |
-| java.lang.String  | [value](#<value>)  |
+| java.lang.String  | [value](#value)  |
 
 ## Element Detail
 ### value
