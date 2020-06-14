@@ -5,7 +5,7 @@
 @Retention(value=RUNTIME)  
 public @interface Secured  
 ```
-The value of Secured annotation is the name of the class that implements [SecuredInterface](../SecuredInterface). If the [process](../SecuredInterface#process)(javax.servlet.http.HttpServletRequest request, javax.servlet.http.HttpSession session, javax.servlet.ServletContext servletContext) method returns true then the service is processed. Otherwise, the action depends on the [ifNotProcessed](../SecuredInterface#ifNotProcessed)() method.
+The value of Secured annotation is the name of the class that implements [SecuredInterface](./SecuredInterface). If the [process](./SecuredInterface#process)(javax.servlet.http.HttpServletRequest request, javax.servlet.http.HttpSession session, javax.servlet.ServletContext servletContext) method returns true then the service is processed. Otherwise, the action depends on the [ifNotProcessed](./SecuredInterface#ifNotProcessed)() method.
 
 ## Element Summary
 | Type  | Element | 
