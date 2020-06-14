@@ -1,5 +1,5 @@
 ### com.thinking.machines.webservice.annotation
-# @Path annotation
+# Annotation Type Path
 ```java
 @Target({value=TYPE, value=METHOD})  
 @Retention(value=RUNTIME)  
