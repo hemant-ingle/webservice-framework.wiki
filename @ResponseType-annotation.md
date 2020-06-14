@@ -1,9 +1,10 @@
 ### com.thinking.machines.webservice.annotation
 # @ResponseType annotation
+```java
 @Target(value=METHOD)  
 @Retention(value=RUNTIME)  
 public @interface ResponseType  
-
+```
 The value of ResponseType annotation is a string value specifying the type of data contained in the response, the default `"HTML/TEXT"` is used.
 
 The values supported by ResponseType annotation are the following:  
