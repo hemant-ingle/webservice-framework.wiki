@@ -19,7 +19,7 @@ The values supported by ResponseType annotation are the following:
 
 If the return type of a service is void then the value of ResponseType annotation is `"NOTHING"`.  
 ## Element Summary
-| Type  | Element and Description | 
+| Type  | Element | 
 | :---: | :---: |
 | java.lang.String  | [value](#value)  |
 
