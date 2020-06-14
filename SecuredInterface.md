@@ -3,7 +3,7 @@
 ```java
 public interface SecuredInterface
 ```
-<annotaion-description>
+
 
 ## Method Summary
 | Type  | Method | 
@@ -15,15 +15,16 @@ public interface SecuredInterface
 ### ifNotProcessed
 > public java.lang.Object ifNotProcessed()
 
-<method-description>
-
 &nbsp;&nbsp;&nbsp; **Returns:**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <return-description>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TODO
 
 ### process
 > public boolean process(javax.servlet.http.HttpServletRequest request, javax.servlet.http.HttpSession session, javax.servlet.ServletContext servletContext)
 
-<method-description>
+&nbsp;&nbsp;&nbsp; **Parameters:**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; request - the request object that is passed to the servlet.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; session - the current session associated with this request.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; servletContext - the context in which the servlet is running.  
 
 &nbsp;&nbsp;&nbsp; **Returns:**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <return-description>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TODO
