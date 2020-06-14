@@ -4,10 +4,10 @@ public interface SecuredInterface
 <annotaion-description>
 
 ## Method Summary
-| Type  | Method and Description | 
+| Type  | Method | 
 | :---: | :---: |
-| java.lang.Object  | [ifNotProcessed()](#ifNotProcessed)  |
-| boolean | [process()](#process)  |
+| java.lang.Object  | [ifNotProcessed](#ifNotProcessed)()  |
+| boolean | [process](#process)(javax.servlet.http.HttpServletRequest request, javax.servlet.http.HttpSession session, javax.servlet.ServletContext servletContext)  |
 
 ## Method Detail
 ### ifNotProcessed
