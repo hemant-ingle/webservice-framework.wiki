@@ -12,10 +12,10 @@ The values supported by ResponseType annotation are the following:
 &nbsp;&nbsp;&nbsp; The response is an empty string("").  
 
 **`"JSON"`**  
-&nbsp;&nbsp;&nbsp; The response is a stringified JavaScript object created by parsing the contents of data(object returned by a service) as JSON.  
+&nbsp;&nbsp;&nbsp; The response is a stringified JavaScript object created by parsing the contents of data(result produced by a service) as JSON.  
 
 **`"HTML/TEXT"`**  
-&nbsp;&nbsp;&nbsp; The response is a string representing an object returned by a service.  
+&nbsp;&nbsp;&nbsp; The response is a string representing an object(result produced by a service) returned by a service.  
 
 If the return type of a service is void then the value of ResponseType annotation is `"NOTHING"`.  
 ## Element Summary
