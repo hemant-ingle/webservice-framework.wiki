@@ -11,7 +11,7 @@ Extracts the file(s) from the request, store the uploaded file(s) to _{path-to-t
 &nbsp;&nbsp;&nbsp; 30 MB
 
 ## Example
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\requestFile.html.
 > ### requestFile.html
 ```html
@@ -36,13 +36,13 @@ Extracts the file(s) from the request, store the uploaded file(s) to _{path-to-t
 </body>
 </html>
 ```
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\serviceConfiguration.conf.
 > ### serviceConfiguration.conf
 ```json
 {"packages":["com.thinking.machines.examples"]}
 ```
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\com\thinking\machines\examples\RequestFileExample.java.
 > ### RequestFileExample.java
 ```java
