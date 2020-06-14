@@ -1,6 +1,8 @@
 ### com.thinking.machines.webservice.interfaces
 # Interface SecuredInterface
+```java
 public interface SecuredInterface
+```
 <annotaion-description>
 
 ## Method Summary
