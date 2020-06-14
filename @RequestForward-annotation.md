@@ -20,7 +20,7 @@ Forwards the request to another resource (servlet, JSP, HTML page, or service) p
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ""
 
 ## Example
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\requestForward.html.
 > ### requestForward.html
 ```html
@@ -38,7 +38,7 @@ Forwards the request to another resource (servlet, JSP, HTML page, or service) p
 </body>
 </html>
 ```
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\index.html.
 > ### index.html
 ```html
@@ -53,13 +53,13 @@ Forwards the request to another resource (servlet, JSP, HTML page, or service) p
 </body>
 </html>
 ```
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\serviceConfiguration.conf.
 > ### serviceConfiguration.conf
 ```json
 {"packages":["com.thinking.machines.examples"]}
 ```
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\com\thinking\machines\examples\RequestForwardExample.java.
 > ### RequestForwardExample.java
 ```java
