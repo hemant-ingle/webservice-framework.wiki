@@ -20,7 +20,7 @@ The value of Secured annotation is the name of the class that implements [Secure
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ""
 
 ## Example
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\secured.html.
 > ### secured.html
 ```html
@@ -56,13 +56,13 @@ window.addEventListener("load",sendRequest);
 </body>
 </html>
 ```
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\serviceConfiguration.conf.
 > ### serviceConfiguration.conf
 ```json
 {"packages":["com.thinking.machines.examples"]}
 ```
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\com\thinking\machines\examples\Helper.java.
 > ### Helper.java
 ```java
@@ -80,7 +80,7 @@ session.setAttribute("securedData",data);
 }
 }
 ```
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\com\thinking\machines\examples\ProcessChecker.java.
 > ### ProcessChecker.java
 ```java
@@ -104,7 +104,7 @@ return "Unsecured Data";
 }
 }
 ```
-**Path:**  
+**File location:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\classes\com\thinking\machines\examples\SecuredExample.java.
 > ### SecuredExample.java
 ```java
