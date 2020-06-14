@@ -1,9 +1,10 @@
 ### com.thinking.machines.webservice.annotation
 # @RequestForward annotation
+```java
 @Target(value=METHOD)  
 @Retention(value=RUNTIME)  
 public @interface RequestForward  
-
+```
 Forwards the request to another resource (servlet, JSP, HTML page, or service) provided by the value of RequestForward annotation.
 
 ## Element Summary
