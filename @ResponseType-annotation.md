@@ -11,12 +11,12 @@ public @interface ResponseType
 | :---: | :---: |
 | java.lang.String  | [value](#<value>)  |
 
-## Element Details
+## Element Detail
 ### value
 > public java.lang.String value
 
 &nbsp;&nbsp;&nbsp; **Default:**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **""**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ""
 
 ## Example
 **Path:**  
