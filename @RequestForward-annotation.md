@@ -1,4 +1,4 @@
-### com.thinking.machines.webservice.annotation;
+### com.thinking.machines.webservice.annotation
 # @RequestForward annotation
 @Target(value=METHOD)  
 @Retention(value=RUNTIME)  
@@ -16,7 +16,7 @@ public @interface RequestForward
 > public java.lang.String value
 
 &nbsp;&nbsp;&nbsp; **Default:**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **""**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ""
 
 ## Example
 **Path:**  
