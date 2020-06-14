@@ -3,7 +3,7 @@
 ```java
 public interface SecuredInterface
 ```
-Guidelines for the class whose name will be given as the value of [@Secured annotation](../@Secured-Annotation).
+Guidelines for the class whose name will be given as the value of [@Secured annotation](./@Secured-Annotation).
 
 ## Method Summary
 | Type  | Method | 
