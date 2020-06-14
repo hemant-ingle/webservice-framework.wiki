@@ -1,5 +1,5 @@
 ### com.thinking.machines.webservice.annotation
-# @RequestForward annotation
+# Annotation Type RequestForward
 ```java
 @Target(value=METHOD)  
 @Retention(value=RUNTIME)  
