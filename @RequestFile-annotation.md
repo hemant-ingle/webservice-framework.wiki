@@ -6,6 +6,9 @@ public @interface RequestFile
 
 Extracts the file(s) from the request, store the uploaded file(s) to _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\WEB-INF\uploads directory and provide path of the file(s). The user of RequestFile annotation should create a service that must have a parameter of File[] type.
 
+**Max File Size:**  
+&nbsp;&nbsp;&nbsp; 30 MB
+
 ## Example
 **Path:**  
 &nbsp; _{path-to-tomcat-directory}_\webapps\\_{web-application-name}_\requestFile.html.
