@@ -4,8 +4,20 @@
 @Retention(value=RUNTIME)  
 public @interface ResponseType  
 
-<annotaion-description>
+The value of ResponseType annotation is a string value specifying the type of data contained in the response, the default `"HTML/TEXT"` is used.
 
+The values supported by ResponseType annotation are the following:  
+
+**`"NOTHING"`**  
+&nbsp;&nbsp;&nbsp; The response is an empty string("").  
+
+**`"JSON"`**  
+&nbsp;&nbsp;&nbsp; The response is a stringified JavaScript object created by parsing the contents of data(object returned by a service) as JSON.  
+
+**`"HTML/TEXT"`**  
+&nbsp;&nbsp;&nbsp; The response is a string representing an object returned by a service.  
+
+If the return type of a service is void then the value of ResponseType annotation is `"NOTHING"`.  
 ## Element Summary
 | Type  | Element and Description | 
 | :---: | :---: |
